@@ -1,0 +1,9 @@
+{
+  "name": "Lost Signal — English Adventure",
+  "short_name": "Lost Signal",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#05060f",
+  "theme_color": "#05060f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
